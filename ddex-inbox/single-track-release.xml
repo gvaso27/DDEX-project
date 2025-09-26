@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NewReleaseMessage xmlns="http://ddex.net/xml/ern/382" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Release>
+        <ICPN>1234567890123</ICPN>
+        <ReferenceTitle>
+            <TitleText>Midnight Dreams</TitleText>
+        </ReferenceTitle>
+        <ReleaseType>Single</ReleaseType>
+        <ReleaseDate>2024-03-15</ReleaseDate>
+    </Release>
+    <SoundRecording>
+        <ISRC>USRC17607839</ISRC>
+        <ReferenceTitle>
+            <TitleText>Midnight Dreams</TitleText>
+        </ReferenceTitle>
+        <Duration>PT3M45S</Duration>
+        <Contributors>
+            <Artist>
+                <ArtistName>Sarah Johnson</ArtistName>
+                <ArtistRole>MainArtist</ArtistRole>
+            </Artist>
+            <Artist>
+                <ArtistName>Mike Producer</ArtistName>
+                <ArtistRole>Producer</ArtistRole>
+            </Artist>
+        </Contributors>
+    </SoundRecording>
+</NewReleaseMessage>

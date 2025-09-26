@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NewReleaseMessage xmlns="http://ddex.net/xml/ern/382">
+    <Release>
+        <ICPN>9876543210987</ICPN>
+        <ReferenceTitle>
+            <TitleText>Electric Horizons</TitleText>
+        </ReferenceTitle>
+        <ReleaseType>Album</ReleaseType>
+        <ReleaseDate>2024-06-01</ReleaseDate>
+    </Release>
+    <SoundRecording>
+        <ISRC>GBUM71505078</ISRC>
+        <ReferenceTitle>
+            <TitleText>Neon Lights</TitleText>
+        </ReferenceTitle>
+        <Duration>PT4M12S</Duration>
+        <Contributors>
+            <Artist>
+                <ArtistName>Electric Wave</ArtistName>
+                <ArtistRole>MainArtist</ArtistRole>
+            </Artist>
+            <Artist>
+                <ArtistName>DJ Thunder</ArtistName>
+                <ArtistRole>FeaturedArtist</ArtistRole>
+            </Artist>
+        </Contributors>
+    </SoundRecording>
+    <SoundRecording>
+        <ISRC>GBUM71505079</ISRC>
+        <ReferenceTitle>
+            <TitleText>Digital Storm</TitleText>
+        </ReferenceTitle>
+        <Duration>PT3M28S</Duration>
+        <Contributors>
+            <Artist>
+                <ArtistName>Electric Wave</ArtistName>
+                <ArtistRole>MainArtist</ArtistRole>
+            </Artist>
+        </Contributors>
+    </SoundRecording>
+    <SoundRecording>
+        <ISRC>GBUM71505080</ISRC>
+        <ReferenceTitle>
+            <TitleText>Cyber Dreams</TitleText>
+        </ReferenceTitle>
+        <Duration>PT5M03S</Duration>
+        <Contributors>
+            <Artist>
+                <ArtistName>Electric Wave</ArtistName>
+                <ArtistRole>MainArtist</ArtistRole>
+            </Artist>
+            <Artist>
+                <ArtistName>Luna Vocals</ArtistName>
+                <ArtistRole>Vocalist</ArtistRole>
+            </Artist>
+        </Contributors>
+    </SoundRecording>
+    <SoundRecording>
+        <ISRC>GBUM71505081</ISRC>
+        <ReferenceTitle>
+            <TitleText>Horizon's End</TitleText>
+        </ReferenceTitle>
+        <Duration>PT6M15S</Duration>
+        <Contributors>
+            <Artist>
+                <ArtistName>Electric Wave</ArtistName>
+                <ArtistRole>MainArtist</ArtistRole>
+            </Artist>
+        </Contributors>
+    </SoundRecording>
+</NewReleaseMessage>
+

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NewReleaseMessage>
+    <Release>
+        <ICPN>0000111122223</ICPN>
+        <ReferenceTitle>
+            <TitleText>Test Release</TitleText>
+        </ReferenceTitle>
+        <ReleaseType>Single</ReleaseType>
+        <ReleaseDate>2024-01-01</ReleaseDate>
+    </Release>
+    <SoundRecording>
+        <ISRC>TEST12340001</ISRC>
+        <ReferenceTitle>
+            <TitleText>Simple Track</TitleText>
+        </ReferenceTitle>
+        <Duration>PT2M30S</Duration>
+        <Contributors>
+            <Artist>
+                <ArtistName>Test Artist</ArtistName>
+                <ArtistRole>MainArtist</ArtistRole>
+            </Artist>
+        </Contributors>
+    </SoundRecording>
+</NewReleaseMessage>
